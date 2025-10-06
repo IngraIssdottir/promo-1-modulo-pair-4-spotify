@@ -10,7 +10,7 @@ header {
     
 }
 
-nav {
+.nav_ham {
     width: 100%;
     display: flex;
     flex-direction: row;
@@ -101,3 +101,19 @@ footer {
     height: 100px;
 }
 
+@media (width > 480px) {
+    .menu {
+        display: none;
+
+    }
+    .nav_list {
+        color: white;
+        display: flex;
+        list-style: none;
+        gap: 20px;
+        justify-content: flex-end;
+    
+    
+    }
+
+}
