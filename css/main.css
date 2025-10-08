@@ -32,7 +32,7 @@ header {
     color: white;
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 20px;
 }
 
 h1 {
@@ -96,24 +96,128 @@ h2 {
 }
 
 footer {
-    background-color: black;
-    color: white;
-    height: 100px;
+  background-color: black;
+  color: #787878;
+  font-size: small;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 20px;
 }
 
-@media (width > 480px) {
-    .menu {
-        display: none;
+.footer-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+}
 
-    }
-    .nav_list {
-        color: white;
-        display: flex;
-        list-style: none;
-        gap: 20px;
-        justify-content: flex-end;
-    
-    
-    }
+.copyright {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: self-end;
+}
+
+.country {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  align-content: flex-end;
+}
+
+.flag {
+  height: 20px;
+}
+
+.nav-list {
+  display: none;
+  align-items: center;
+  gap: 20px;
+  color: white;
+  list-style: none;
+  justify-content: flex-end;
+  text-wrap: nowrap;
+}
+/* versión tablet */
+@media (width >= 480px) {
+  header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .nav-logo {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .menu {
+    display: none;
+  }
+
+  .nav-list {
+    display: flex !important;
+  }
+
+  button {
+    width: 150px;
+    font-size: 10px;
+    padding: 10px;
+  }
+
+  .features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+
+  .hero {
+    background-color: #539cf0;
+    padding: 15px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background-image: url("../Imagenes/premium_dancer.png");
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: contain;
+  }
+
+  h1 {
+    font-size: 45px;
+  }
+  p {
+    font-size: 20px;
+  }
+
+  small {
+    font-size: 12px;
+  }
+}
+
+/* versión desktop */
+
+@media (width >= 1000px) {
+
+.features {
+    display: flex;
+    flex-direction: row;
+}    
+
+.feature {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.section_white {
+    gap: 40px;
+}
 
 }
